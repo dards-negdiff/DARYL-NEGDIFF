@@ -1,0 +1,204 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DARYL-NEGDIFF — Daryl P. Rontas, student portfolio and projects.">
+  <title>DARYL-NEGDIFF — Daryl P. Rontas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="grid-overlay"></div>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="loader" id="loader"><div class="loader-mark">D<span>—</span>N</div><div class="loader-line"><span></span></div><small>INITIALIZING PORTFOLIO</small></div>
+
+  <header class="header" id="header">
+    <a class="logo" href="#home">DARYL<span>—</span>NEGDIFF</a>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#calculator">Calculator</a><a href="#education">Education</a><a href="#notes">Notes</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><span id="themeIcon">☾</span></button>
+      <a class="button button-small" href="{{ url_for('download_resume') }}">DOWNLOAD PDF ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">DIGITAL PORTFOLIO / 2026</p>
+          <p class="hero-intro">Hello, I'm</p>
+          <h1>Daryl<br><span class="outline-text">Rontas.</span></h1>
+          <p class="hero-description">A student exploring technology, web development, computer systems, and the process of turning ideas into working digital experiences.</p>
+          <div class="hero-actions"><a class="button" href="#projects">EXPLORE PROJECTS <span>↗</span></a><a class="text-link" href="#contact">Get in touch</a></div>
+          <div class="hero-meta"><span>BASED IN CAMARINES SUR</span><span>STUDENT / BUILDER</span><span>OPEN TO LEARNING</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit"></div>
+          <div class="portrait-frame">
+            <div class="portrait-top"><span>PROFILE / 001</span><span>2026</span></div>
+            <div class="portrait-image"><img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Portrait of Daryl" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="portrait-fallback"><span>DR</span><small>DARYL P. RONTAS</small></div></div>
+            <div class="portrait-bottom"><span>CREATIVE TECHNOLOGY</span><span>PH / 13°N</span></div>
+          </div>
+          <div class="floating-note note-one">STATUS: LEARNING<br>MODE: BUILD / TEST</div>
+          <div class="floating-note note-two">IDEAS → SYSTEMS<br>VERSION 01.26</div>
+        </div>
+      </div>
+      <div class="scroll-indicator"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="manifesto section" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span>THE PERSON BEHIND THE WORK</span></div>
+      <div class="manifesto-content reveal">
+        <p class="manifesto-kicker">A WORK IN PROGRESS — BY DESIGN</p>
+        <h2>Curiosity is the<br>starting point.<br><span class="outline-text">Building is the method.</span></h2>
+        <div class="manifesto-bottom"><p>{{ profile.summary }}</p><a class="circle-link" href="#skills">DISCOVER<br><span>↓</span></a></div>
+      </div>
+    </section>
+
+    <section class="details section">
+      <div class="section-label"><span>02 / SNAPSHOT</span><span>AT A GLANCE</span></div>
+      <div class="details-grid">
+        <article class="detail-card reveal"><span class="detail-number">01</span><span class="detail-label">CURRENT FOCUS</span><h3>Web & Systems</h3><p>Learning how front-end interfaces and back-end applications work together.</p></article>
+        <article class="detail-card reveal"><span class="detail-number">02</span><span class="detail-label">APPROACH</span><h3>Learn by Doing</h3><p>Testing ideas, fixing errors, and improving projects through practical work.</p></article>
+        <article class="detail-card reveal"><span class="detail-number">03</span><span class="detail-label">DIRECTION</span><h3>Technology</h3><p>Building a stronger foundation in programming, computer systems, and digital design.</p></article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-label"><span>03 / CAPABILITIES</span><span>TOOLS & LEARNING AREAS</span></div>
+      <div class="section-heading"><h2>Skills in<br><span class="outline-text">development.</span></h2><p>A practical list of technologies and areas currently being studied or used in personal work. No inflated proficiency claims.</p></div>
+      <div class="skill-groups">
+        <div class="skill-group"><div class="skill-group-head"><span>01</span><h3>Web Development</h3><span class="skill-symbol">↗</span></div><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flask</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>02</span><h3>Programming & Tools</h3><span class="skill-symbol">⌘</span></div><div class="skill-tags"><span>Python</span><span>Git</span><span>VS Code</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>03</span><h3>Computer Systems</h3><span class="skill-symbol">▦</span></div><div class="skill-tags"><span>Computer Systems Servicing</span><span>Hardware Basics</span><span>Troubleshooting</span></div></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-label"><span>04 / SELECTED WORK</span><span>PROJECT ARCHIVE</span></div>
+      <div class="section-heading projects-heading"><h2>Things I've<br><span class="outline-text">worked on.</span></h2><p>School concepts and personal builds. New projects can be uploaded through the project manager.</p></div>
+      <div class="project-controls"><label class="project-search"><span>SEARCH WORK</span><input type="search" id="projectSearch" placeholder="Find a project..." autocomplete="off" aria-label="Search projects"></label><div class="filters"><button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="web">WEB</button><button class="filter" data-filter="school">SCHOOL</button><button class="filter" data-filter="personal">PERSONAL</button><button class="filter" data-filter="tools">TOOLS</button></div><span class="project-count" id="projectCount">{{ projects|length + 4 }} PROJECTS</span></div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card reveal" data-category="web"><div class="project-image project-image-one"><div class="project-image-content"><span class="mock-window-dots">● ● ●</span><span class="mock-window-title">PERSONAL / WEB SYSTEM</span><strong>DARYL<br>—NEGDIFF</strong><span class="mock-window-footer">FLASK · HTML · CSS · JS</span></div><a class="project-open" href="#contact" aria-label="Portfolio details">↗</a></div><div class="project-info"><div><span class="project-type">WEB DEVELOPMENT / IN PROGRESS</span><h3>Personal Digital Portfolio</h3><p>A responsive Flask-based portfolio with a project manager, downloadable CV, and interactive tools.</p></div><div class="project-tags"><span>Python</span><span>Flask</span><span>JavaScript</span></div></div></article>
+
+        <article class="project-card reveal" data-category="school"><div class="project-image project-image-two"><div class="golden-brand"><span>GOLDEN BITE CO.</span><strong>CRISPY<br>CHEESY</strong><small>POTATO BALLS / CCPB</small></div><a class="project-open" href="#contact" aria-label="Project details">↗</a></div><div class="project-info"><div><span class="project-type">SCHOOL / ENTREPRENEURSHIP</span><h3>Golden Bite Co. — CCPB</h3><p>A school entrepreneurship concept for Crispy Cheesy Potato Balls, including product identity, branding, and business presentation.</p></div><div class="project-tags"><span>Branding</span><span>Product Planning</span><span>Presentation</span></div></div></article>
+
+        <article class="project-card reveal" data-category="tools"><div class="project-image calculator-preview"><div class="mini-calc"><span>SCIENTIFIC / 01</span><strong>sin(π/2)</strong><b>1</b><div>AC　±　%　÷<br>7　8　9　×<br>4　5　6　−</div></div><a class="project-open" href="#calculator" aria-label="Open calculator">↗</a></div><div class="project-info"><div><span class="project-type">INTERACTIVE TOOL</span><h3>Scientific Calculator</h3><p>A browser-based calculator supporting trigonometry, logarithms, powers, roots, and expression history.</p></div><div class="project-tags"><span>JavaScript</span><span>Math</span><span>Interactive</span></div></div></article>
+
+        <article class="project-card reveal" data-category="personal"><div class="project-image project-image-four"><div class="data-art"><span>IDEA / EXECUTION</span><strong>BUILD.<br>TEST.<br>REFINE.</strong><i>001 — 002 — 003</i></div><a class="project-open" href="#about" aria-label="Read about process">↗</a></div><div class="project-info"><div><span class="project-type">PERSONAL / PROCESS</span><h3>Learning Through Projects</h3><p>A continuing collection of experiments, troubleshooting notes, and practical technology exercises.</p></div><div class="project-tags"><span>Research</span><span>Practice</span><span>Iteration</span></div></div></article>
+
+        {% for project in projects %}
+        <article class="project-card reveal" data-category="{{ project['category'] }}">
+          <div class="project-image uploaded-project">
+            {% if project['thumbnail'] %}
+              <img src="{{ url_for('project_image', project_id=project['id']) }}" alt="{{ project['title'] }} preview">
+            {% else %}
+              <div class="uploaded-placeholder"><span>PROJECT FILE / {{ "%03d"|format(project['id']) }}</span><strong>{{ project['title'] }}</strong></div>
+            {% endif %}
+            {% if project['project_url'] %}
+              <a class="project-open" href="{{ project['project_url'] }}" target="_blank" rel="noopener noreferrer" aria-label="Open project">↗</a>
+            {% endif %}
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-type">{{ project['category']|upper }} / PUBLISHED PROJECT</span>
+              <h3>{{ project['title'] }}</h3>
+              <p>{{ project['description'] }}</p>
+            </div>
+            <div class="project-tags">{% for tag in project['technologies'].split(',') if tag.strip() %}<span>{{ tag.strip() }}</span>{% endfor %}</div>
+            <div class="project-links">
+              {% if project['repo_url'] %}<a href="{{ project['repo_url'] }}" target="_blank" rel="noopener noreferrer">SOURCE ↗</a>{% endif %}
+              {% if project['attachment'] %}<a href="{{ url_for('download_project', project_id=project['id']) }}" target="_blank" rel="noopener noreferrer">VIEW / DOWNLOAD FILE ↗</a>{% endif %}
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      <p class="project-note">Browse published projects or use the upload page to add, edit, and manage project entries.</p>
+    </section>
+
+    <section class="calculator-section section" id="calculator">
+      <div class="section-label"><span>05 / INTERACTIVE TOOL</span><span>SCIENTIFIC CALCULATOR</span></div>
+      <div class="section-heading"><h2>Calculate<br><span class="outline-text">something.</span></h2><p>Supports standard arithmetic, powers, roots, trigonometry, logarithms, constants, and degree/radian mode.</p></div>
+      <div class="calculator reveal">
+        <div class="calc-top"><span>NEGDIFF / SCI-CALC 1.0</span><button id="angleMode" class="angle-mode" type="button">DEG</button></div>
+        <div class="calc-screen"><div id="calcExpression" class="calc-expression" aria-live="polite">Ready</div><output id="calcDisplay">0</output></div>
+        <div class="calc-keys">
+          <button data-action="clear" class="key key-function">AC</button><button data-value="(" class="key key-function">(</button><button data-value=")" class="key key-function">)</button><button data-value="%" class="key key-function">%</button><button data-value="/" class="key key-operator">÷</button>
+          <button data-value="sin(" class="key key-function">sin</button><button data-value="cos(" class="key key-function">cos</button><button data-value="tan(" class="key key-function">tan</button><button data-value="sqrt(" class="key key-function">√</button><button data-value="*" class="key key-operator">×</button>
+          <button data-value="7" class="key">7</button><button data-value="8" class="key">8</button><button data-value="9" class="key">9</button><button data-value="^" class="key key-function">xʸ</button><button data-value="-" class="key key-operator">−</button>
+          <button data-value="4" class="key">4</button><button data-value="5" class="key">5</button><button data-value="6" class="key">6</button><button data-value="log(" class="key key-function">log</button><button data-value="+" class="key key-operator">+</button>
+          <button data-value="1" class="key">1</button><button data-value="2" class="key">2</button><button data-value="3" class="key">3</button><button data-value="ln(" class="key key-function">ln</button><button data-action="backspace" class="key key-function">⌫</button>
+          <button data-value="0" class="key key-zero">0</button><button data-value="." class="key">.</button><button data-value="pi" class="key key-function">π</button><button data-value="e" class="key key-function">e</button><button data-action="equals" class="key key-equals">=</button>
+        </div>
+        <p class="calc-hint">Keyboard supported · Enter to calculate · Esc to clear · Use explicit multiplication (×)</p>
+        <div class="calc-history-wrap">
+          <div class="calc-history-head"><span>RECENT CALCULATIONS</span><button type="button" id="clearCalcHistory">CLEAR HISTORY</button></div>
+          <ol id="calcHistory" class="calc-history"><li class="history-empty">Your calculations will appear here.</li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="section-label"><span>06 / APPROACH</span><span>HOW I WORK</span></div>
+      <div class="section-heading"><h2>From question<br>to <span class="outline-text">solution.</span></h2><p>A simple cycle for learning and building without pretending every attempt works on the first try.</p></div>
+      <div class="process-list">
+        <div class="process-item"><span>01</span><h3>Understand</h3><p>Define the problem, gather information, and identify what needs to work.</p><span class="process-arrow">↗</span></div>
+        <div class="process-item"><span>02</span><h3>Experiment</h3><p>Build a small version, test assumptions, and learn from the result.</p><span class="process-arrow">↗</span></div>
+        <div class="process-item"><span>03</span><h3>Improve</h3><p>Fix issues, refine the interface, and make the result more reliable.</p><span class="process-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="section-label"><span>07 / EDUCATION</span><span>ACADEMIC BACKGROUND</span></div>
+      <div class="education-layout">
+        <div class="section-heading"><h2>Learning<br><span class="outline-text">foundations.</span></h2><p>Current academic background and technical learning direction.</p></div>
+        <article class="education-card"><span class="education-year">PRESENT</span><div><span class="education-type">SENIOR HIGH SCHOOL</span><h3>{{ profile.education }}</h3><p>{{ profile.track }}</p><small>San Jose, Camarines Sur, Philippines</small></div><span class="education-mark">↗</span></article>
+      </div>
+    </section>
+
+    <section class="goals">
+      <div class="goals-content reveal"><p class="eyebrow">THE NEXT ITERATION</p><h2>Build useful things.<br><span class="outline-text">Keep getting better.</span></h2><p>The goal is to develop real capability through consistent practice: understand the fundamentals, finish projects, document the work, and improve the quality of each result.</p></div>
+    </section>
+
+    <section class="quote-section section" id="notes">
+      <div class="section-label"><span>08 / FIELD NOTES</span><span>SMALL REMINDERS</span></div>
+      <div class="quote-card reveal">
+        <span class="quote-mark">“</span>
+        <p id="rotatingQuote">Good work is built through curiosity, patience, and iteration.</p>
+        <div class="quote-footer"><span id="quoteIndex">NOTE 01 / 04</span><button type="button" id="nextQuote" class="text-button">NEXT NOTE ↗</button></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-label"><span>09 / CONTACT</span><span>START A CONVERSATION</span></div>
+      <div class="contact-content">
+        <p class="eyebrow">HAVE A QUESTION OR OPPORTUNITY?</p>
+        <h2>Let's talk<span class="outline-text">.</span></h2>
+        <a class="contact-email" href="mailto:{{ profile.email }}" id="contactEmail">{{ profile.email }} <span>↗</span></a>
+        <div class="contact-links"><a href="mailto:{{ profile.email }}?subject=Portfolio%20Inquiry">SEND AN EMAIL ↗</a><a href="{{ url_for('download_resume') }}">DOWNLOAD PDF ↗</a><button type="button" class="copy-email" id="copyEmail">COPY EMAIL ⧉</button></div>
+        <p class="contact-warning" id="copyFeedback" aria-live="polite">For inquiries, collaborations, and opportunities, send an email to the address above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home">DARYL<span>—</span>NEGDIFF</a>
+    <span>DESIGNED / BUILT / ITERATED</span>
+    <span>© <span id="currentYear">2026</span> DARYL P. RONTAS</span>
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
+    <a class="admin-link" href="{{ url_for('admin_dashboard') }}">UPLOAD PROJECT ↗</a>
+  </footer>
+</body>
+</html>
